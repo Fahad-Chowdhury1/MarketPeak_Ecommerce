@@ -105,3 +105,24 @@ Next i will push my changes to GitHub by uploading my developmental branch with 
 - Review and Merge the PR: Review the changes for any potential issues. Once satified, merge the pull request into the main branch, incorporating the new features or fixes into the production codebase.
 
 
+![Merging_Branches](IMG/Merging_Branches.png)
+
+- Push the Merged Changes to GitHub and ensure that my local main branch, now containing the updates, is pushed to the remote repository on GitHub.
+
+![Pushing_Changes](IMG/Push_Changes.png)
+
+#### <b>Step 4:</b> Deploying Updates to the Production Server
+
+I will pull the latest changes on the server SSH into my AWS EC2 isntance where the production website is hosted. I will Navigate to the websites directory and pull the latest changes from the main branch.
+
+![Git_Pull_Origin](image.png)
+
+#### <b>Step 5:</b> Testing the New Changes
+
+- Access the WEbsite: Open a web browser and navigate to the public IP address of your EC2 instance. Test the new features or fixes to ensure they work as expected in the live environment.
+
+![Testing_Changes](image.png)
+
+
+
+
