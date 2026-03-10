@@ -88,4 +88,20 @@ To ensure a smooth workflow for developing, testing, and deploying my e-commerce
 
 Next i will stage my changes: After making my changes, i will add them to the staging area in Git. This prepares the changes for a commit.
 
+![Staging_Change](image.png)
+
+Next i will commit my changes by securing saving my changes in the Git repository with a commit. including a descriptive message about the updates.
+
+![Change_Commits](image-1.png)
+
+Next i will push my changes to GitHub by uploading my developmental branch with the new changes to GitHub. This enables collaboration and version tracking.
+
+![Git_Push](image-2.png)
+
+#### <b>Step 3:</b> Pull Requests and Merging to the Main branch
+
+- Create a pull request (PR) on GitHub, create a pull request to merge the development branch into the main branch. This process is crucial for code review and maintaining code quality.
+
+- Review and Merge the PR: Review the changes for any potential issues. Once satified, merge the pull request into the main branch, incorporating the new features or fixes into the production codebase.
+
 
